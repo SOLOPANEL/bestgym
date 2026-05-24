@@ -1,0 +1,50 @@
+@keyframes ribbonDrift {
+  0% {
+    transform: translate3d(-8%, 0, 0) rotate(-8deg);
+  }
+
+  50% {
+    transform: translate3d(8%, -18px, 0) rotate(6deg);
+  }
+
+  100% {
+    transform: translate3d(-8%, 0, 0) rotate(-8deg);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(9px);
+  }
+}
+
+@keyframes splash {
+  0% {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  75% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(34px);
+  transition: opacity 700ms ease, transform 700ms ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
